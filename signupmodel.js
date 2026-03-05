@@ -43,7 +43,7 @@ const signupSchema = new mongoose.Schema({
     },
     role: {
         type: String,
-        enum: ['Receptionist', 'Doctor'],
+        enum: ['Receptionist', 'Doctor','Admin'],
         default: 'Receptionist'
     }
 }, {
